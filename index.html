@@ -199,6 +199,11 @@ section{padding-block:clamp(4rem,9vw,7.5rem)}
   transition:transform .4s cubic-bezier(.22,1,.36,1),box-shadow .4s;
 }
 .strip figure:hover img{transform:translateY(-6px);box-shadow:0 24px 44px -14px rgba(0,0,0,.85),0 0 34px -8px rgba(201,161,95,.3)}
+.cartazes .ct{display:block;padding:0;border:0;background:none;cursor:zoom-in;width:100%}
+#ct-box{padding:0;border:1px solid rgba(201,161,95,.5);background:#14100c;max-width:min(92vw,540px);max-height:92vh}
+#ct-box::backdrop{background:rgba(10,8,6,.92)}
+#ct-box img{display:block;width:100%;height:auto;max-height:92vh;object-fit:contain}
+.ct-x{position:absolute;top:.3rem;right:.5rem;background:rgba(20,16,12,.8);color:#f0e7d4;border:1px solid #c9a15f;border-radius:50%;width:2.4rem;height:2.4rem;font-size:1.5rem;line-height:1;cursor:pointer}
 .strip-hint{font-size:.9rem;color:var(--ink-dim);font-style:italic;margin-top:.4rem}
 .personagens{overflow:hidden}
 .personagens .strip figure{width:min(300px,74vw)}
@@ -310,6 +315,7 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.5rem;background:var(--b
       <a href="#personagens">Personagens</a>
       <a href="#obra">A Obra</a>
       <a href="#ilustracoes">Ilustrações</a>
+      <a href="#cartazes">Cartazes</a>
       <a href="#trailers">Trailers</a>
       <a href="#autor">O Autor</a>
       <a href="#portfolio">Portfólio</a>
@@ -448,6 +454,121 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.5rem;background:var(--b
     <p class="strip-hint">Deslize para o lado para ver mais →</p>
   </div>
 </section>
+
+<!-- ============ CARTAZES ============ -->
+<section class="galeria personagens cartazes" id="cartazes">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2 class="section-title">Os cartazes</h2>
+    <p class="section-lead">Cem cartazes, um mesmo livro: O Reino visto como tecnologia, terror, ficção científica, fantasia, romance, magia, espionagem, guerra e inteligência artificial fora de controle. Toque em um para ampliar.</p>
+  </div>
+  <div class="wrap">
+    <div class="strip" tabindex="0" aria-label="Galeria de cartazes do livro; role horizontalmente">
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de tecnologia"><img src="assets/cv/001-tec-hud.jpg" alt="Cartaz do livro O Reino no estilo tecnologia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de tecnologia"><img src="assets/cv/002-tec-faixa.jpg" alt="Cartaz do livro O Reino no estilo tecnologia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de tecnologia"><img src="assets/cv/003-tec-duotone.jpg" alt="Cartaz do livro O Reino no estilo tecnologia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de tecnologia"><img src="assets/cv/004-tec-espelho.jpg" alt="Cartaz do livro O Reino no estilo tecnologia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de tecnologia"><img src="assets/cv/005-tec-classico.jpg" alt="Cartaz do livro O Reino no estilo tecnologia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de tecnologia"><img src="assets/cv/006-tec-teaser.jpg" alt="Cartaz do livro O Reino no estilo tecnologia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de tecnologia"><img src="assets/cv/007-tec-tipografia.jpg" alt="Cartaz do livro O Reino no estilo tecnologia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de tecnologia"><img src="assets/cv/008-tec-diagonal.jpg" alt="Cartaz do livro O Reino no estilo tecnologia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de tecnologia"><img src="assets/cv/009-tec-hud.jpg" alt="Cartaz do livro O Reino no estilo tecnologia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de tecnologia"><img src="assets/cv/010-tec-moldura.jpg" alt="Cartaz do livro O Reino no estilo tecnologia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de tecnologia"><img src="assets/cv/011-tec-circulo.jpg" alt="Cartaz do livro O Reino no estilo tecnologia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de terror"><img src="assets/cv/012-ter-terror.jpg" alt="Cartaz do livro O Reino no estilo terror" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de terror"><img src="assets/cv/013-ter-terror.jpg" alt="Cartaz do livro O Reino no estilo terror" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de terror"><img src="assets/cv/014-ter-teaser.jpg" alt="Cartaz do livro O Reino no estilo terror" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de terror"><img src="assets/cv/015-ter-classico.jpg" alt="Cartaz do livro O Reino no estilo terror" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de terror"><img src="assets/cv/016-ter-duotone.jpg" alt="Cartaz do livro O Reino no estilo terror" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de terror"><img src="assets/cv/017-ter-terror.jpg" alt="Cartaz do livro O Reino no estilo terror" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de terror"><img src="assets/cv/018-ter-faixa.jpg" alt="Cartaz do livro O Reino no estilo terror" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de terror"><img src="assets/cv/019-ter-tipografia.jpg" alt="Cartaz do livro O Reino no estilo terror" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de terror"><img src="assets/cv/020-ter-diagonal.jpg" alt="Cartaz do livro O Reino no estilo terror" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de terror"><img src="assets/cv/021-ter-arco.jpg" alt="Cartaz do livro O Reino no estilo terror" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de terror"><img src="assets/cv/022-ter-terror.jpg" alt="Cartaz do livro O Reino no estilo terror" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de ficção científica"><img src="assets/cv/023-fic-classico.jpg" alt="Cartaz do livro O Reino no estilo ficção científica" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de ficção científica"><img src="assets/cv/024-fic-espelho.jpg" alt="Cartaz do livro O Reino no estilo ficção científica" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de ficção científica"><img src="assets/cv/025-fic-faixa.jpg" alt="Cartaz do livro O Reino no estilo ficção científica" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de ficção científica"><img src="assets/cv/026-fic-teaser.jpg" alt="Cartaz do livro O Reino no estilo ficção científica" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de ficção científica"><img src="assets/cv/027-fic-circulo.jpg" alt="Cartaz do livro O Reino no estilo ficção científica" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de ficção científica"><img src="assets/cv/028-fic-diagonal.jpg" alt="Cartaz do livro O Reino no estilo ficção científica" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de ficção científica"><img src="assets/cv/029-fic-duotone.jpg" alt="Cartaz do livro O Reino no estilo ficção científica" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de ficção científica"><img src="assets/cv/030-fic-tipografia.jpg" alt="Cartaz do livro O Reino no estilo ficção científica" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de ficção científica"><img src="assets/cv/031-fic-hud.jpg" alt="Cartaz do livro O Reino no estilo ficção científica" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de ficção científica"><img src="assets/cv/032-fic-moldura.jpg" alt="Cartaz do livro O Reino no estilo ficção científica" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de ficção científica"><img src="assets/cv/033-fic-arco.jpg" alt="Cartaz do livro O Reino no estilo ficção científica" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de fantasia"><img src="assets/cv/034-fan-arco.jpg" alt="Cartaz do livro O Reino no estilo fantasia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de fantasia"><img src="assets/cv/035-fan-moldura.jpg" alt="Cartaz do livro O Reino no estilo fantasia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de fantasia"><img src="assets/cv/036-fan-classico.jpg" alt="Cartaz do livro O Reino no estilo fantasia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de fantasia"><img src="assets/cv/037-fan-circulo.jpg" alt="Cartaz do livro O Reino no estilo fantasia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de fantasia"><img src="assets/cv/038-fan-faixa.jpg" alt="Cartaz do livro O Reino no estilo fantasia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de fantasia"><img src="assets/cv/039-fan-teaser.jpg" alt="Cartaz do livro O Reino no estilo fantasia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de fantasia"><img src="assets/cv/040-fan-diagonal.jpg" alt="Cartaz do livro O Reino no estilo fantasia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de fantasia"><img src="assets/cv/041-fan-arco.jpg" alt="Cartaz do livro O Reino no estilo fantasia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de fantasia"><img src="assets/cv/042-fan-tipografia.jpg" alt="Cartaz do livro O Reino no estilo fantasia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de fantasia"><img src="assets/cv/043-fan-duotone.jpg" alt="Cartaz do livro O Reino no estilo fantasia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de fantasia"><img src="assets/cv/044-fan-espelho.jpg" alt="Cartaz do livro O Reino no estilo fantasia" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de romance"><img src="assets/cv/045-rom-arco.jpg" alt="Cartaz do livro O Reino no estilo romance" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de romance"><img src="assets/cv/046-rom-moldura.jpg" alt="Cartaz do livro O Reino no estilo romance" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de romance"><img src="assets/cv/047-rom-circulo.jpg" alt="Cartaz do livro O Reino no estilo romance" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de romance"><img src="assets/cv/048-rom-classico.jpg" alt="Cartaz do livro O Reino no estilo romance" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de romance"><img src="assets/cv/049-rom-teaser.jpg" alt="Cartaz do livro O Reino no estilo romance" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de romance"><img src="assets/cv/050-rom-diagonal.jpg" alt="Cartaz do livro O Reino no estilo romance" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de romance"><img src="assets/cv/051-rom-arco.jpg" alt="Cartaz do livro O Reino no estilo romance" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de romance"><img src="assets/cv/052-rom-faixa.jpg" alt="Cartaz do livro O Reino no estilo romance" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de romance"><img src="assets/cv/053-rom-duotone.jpg" alt="Cartaz do livro O Reino no estilo romance" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de romance"><img src="assets/cv/054-rom-tipografia.jpg" alt="Cartaz do livro O Reino no estilo romance" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de romance"><img src="assets/cv/055-rom-moldura.jpg" alt="Cartaz do livro O Reino no estilo romance" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de magia e ocultismo"><img src="assets/cv/056-mag-circulo.jpg" alt="Cartaz do livro O Reino no estilo magia e ocultismo" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de magia e ocultismo"><img src="assets/cv/057-mag-arco.jpg" alt="Cartaz do livro O Reino no estilo magia e ocultismo" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de magia e ocultismo"><img src="assets/cv/058-mag-terror.jpg" alt="Cartaz do livro O Reino no estilo magia e ocultismo" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de magia e ocultismo"><img src="assets/cv/059-mag-teaser.jpg" alt="Cartaz do livro O Reino no estilo magia e ocultismo" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de magia e ocultismo"><img src="assets/cv/060-mag-espelho.jpg" alt="Cartaz do livro O Reino no estilo magia e ocultismo" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de magia e ocultismo"><img src="assets/cv/061-mag-moldura.jpg" alt="Cartaz do livro O Reino no estilo magia e ocultismo" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de magia e ocultismo"><img src="assets/cv/062-mag-duotone.jpg" alt="Cartaz do livro O Reino no estilo magia e ocultismo" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de magia e ocultismo"><img src="assets/cv/063-mag-circulo.jpg" alt="Cartaz do livro O Reino no estilo magia e ocultismo" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de magia e ocultismo"><img src="assets/cv/064-mag-classico.jpg" alt="Cartaz do livro O Reino no estilo magia e ocultismo" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de magia e ocultismo"><img src="assets/cv/065-mag-faixa.jpg" alt="Cartaz do livro O Reino no estilo magia e ocultismo" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de magia e ocultismo"><img src="assets/cv/066-mag-tipografia.jpg" alt="Cartaz do livro O Reino no estilo magia e ocultismo" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de policial e espionagem"><img src="assets/cv/067-pol-dossie.jpg" alt="Cartaz do livro O Reino no estilo policial e espionagem" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de policial e espionagem"><img src="assets/cv/068-pol-dossie.jpg" alt="Cartaz do livro O Reino no estilo policial e espionagem" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de policial e espionagem"><img src="assets/cv/069-pol-duotone.jpg" alt="Cartaz do livro O Reino no estilo policial e espionagem" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de policial e espionagem"><img src="assets/cv/070-pol-classico.jpg" alt="Cartaz do livro O Reino no estilo policial e espionagem" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de policial e espionagem"><img src="assets/cv/071-pol-teaser.jpg" alt="Cartaz do livro O Reino no estilo policial e espionagem" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de policial e espionagem"><img src="assets/cv/072-pol-faixa.jpg" alt="Cartaz do livro O Reino no estilo policial e espionagem" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de policial e espionagem"><img src="assets/cv/073-pol-diagonal.jpg" alt="Cartaz do livro O Reino no estilo policial e espionagem" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de policial e espionagem"><img src="assets/cv/074-pol-dossie.jpg" alt="Cartaz do livro O Reino no estilo policial e espionagem" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de policial e espionagem"><img src="assets/cv/075-pol-tipografia.jpg" alt="Cartaz do livro O Reino no estilo policial e espionagem" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de policial e espionagem"><img src="assets/cv/076-pol-moldura.jpg" alt="Cartaz do livro O Reino no estilo policial e espionagem" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de policial e espionagem"><img src="assets/cv/077-pol-terror.jpg" alt="Cartaz do livro O Reino no estilo policial e espionagem" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de guerra"><img src="assets/cv/078-gue-propaganda.jpg" alt="Cartaz do livro O Reino no estilo guerra" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de guerra"><img src="assets/cv/079-gue-propaganda.jpg" alt="Cartaz do livro O Reino no estilo guerra" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de guerra"><img src="assets/cv/080-gue-classico.jpg" alt="Cartaz do livro O Reino no estilo guerra" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de guerra"><img src="assets/cv/081-gue-faixa.jpg" alt="Cartaz do livro O Reino no estilo guerra" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de guerra"><img src="assets/cv/082-gue-duotone.jpg" alt="Cartaz do livro O Reino no estilo guerra" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de guerra"><img src="assets/cv/083-gue-diagonal.jpg" alt="Cartaz do livro O Reino no estilo guerra" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de guerra"><img src="assets/cv/084-gue-tipografia.jpg" alt="Cartaz do livro O Reino no estilo guerra" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de guerra"><img src="assets/cv/085-gue-propaganda.jpg" alt="Cartaz do livro O Reino no estilo guerra" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de guerra"><img src="assets/cv/086-gue-teaser.jpg" alt="Cartaz do livro O Reino no estilo guerra" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de guerra"><img src="assets/cv/087-gue-moldura.jpg" alt="Cartaz do livro O Reino no estilo guerra" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de guerra"><img src="assets/cv/088-gue-espelho.jpg" alt="Cartaz do livro O Reino no estilo guerra" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de inteligência artificial fora de controle"><img src="assets/cv/089-ia-hud.jpg" alt="Cartaz do livro O Reino no estilo inteligência artificial fora de controle" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de inteligência artificial fora de controle"><img src="assets/cv/090-ia-teaser.jpg" alt="Cartaz do livro O Reino no estilo inteligência artificial fora de controle" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de inteligência artificial fora de controle"><img src="assets/cv/091-ia-classico.jpg" alt="Cartaz do livro O Reino no estilo inteligência artificial fora de controle" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de inteligência artificial fora de controle"><img src="assets/cv/092-ia-duotone.jpg" alt="Cartaz do livro O Reino no estilo inteligência artificial fora de controle" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de inteligência artificial fora de controle"><img src="assets/cv/093-ia-hud.jpg" alt="Cartaz do livro O Reino no estilo inteligência artificial fora de controle" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de inteligência artificial fora de controle"><img src="assets/cv/094-ia-espelho.jpg" alt="Cartaz do livro O Reino no estilo inteligência artificial fora de controle" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de inteligência artificial fora de controle"><img src="assets/cv/095-ia-faixa.jpg" alt="Cartaz do livro O Reino no estilo inteligência artificial fora de controle" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de inteligência artificial fora de controle"><img src="assets/cv/096-ia-diagonal.jpg" alt="Cartaz do livro O Reino no estilo inteligência artificial fora de controle" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de inteligência artificial fora de controle"><img src="assets/cv/097-ia-circulo.jpg" alt="Cartaz do livro O Reino no estilo inteligência artificial fora de controle" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de inteligência artificial fora de controle"><img src="assets/cv/098-ia-tipografia.jpg" alt="Cartaz do livro O Reino no estilo inteligência artificial fora de controle" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de inteligência artificial fora de controle"><img src="assets/cv/099-ia-hud.jpg" alt="Cartaz do livro O Reino no estilo inteligência artificial fora de controle" loading="lazy" width="540" height="675"></button></figure>
+      <figure><button type="button" class="ct" aria-label="Ampliar cartaz de inteligência artificial fora de controle"><img src="assets/cv/100-ia-propaganda.jpg" alt="Cartaz do livro O Reino no estilo inteligência artificial fora de controle" loading="lazy" width="540" height="675"></button></figure>
+    </div>
+    <p class="strip-hint">Deslize para o lado para ver mais →</p>
+  </div>
+</section>
+<dialog id="ct-box" aria-label="Cartaz ampliado"><img alt=""><button type="button" class="ct-x" aria-label="Fechar">×</button></dialog>
 
 <!-- ============ TRAILERS ============ -->
 <section class="trailers" id="trailers">
@@ -609,6 +730,11 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.5rem;background:var(--b
   },{threshold:.12,rootMargin:'0px 0px -8% 0px'});
   els.forEach(function(e){io.observe(e)});
 })();
+</script>
+<script>
+(function(){var d=document.getElementById('ct-box');if(!d||!d.showModal)return;var im=d.querySelector('img');
+document.querySelectorAll('.cartazes .ct img').forEach(function(i){i.parentNode.addEventListener('click',function(){im.src=i.src;im.alt=i.alt;d.showModal();});});
+d.addEventListener('click',function(e){if(e.target===d||e.target.classList.contains('ct-x'))d.close();});})();
 </script>
 </body>
 </html>
