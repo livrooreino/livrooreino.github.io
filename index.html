@@ -128,7 +128,7 @@ p{text-wrap:pretty}
 .hero-ctas{display:flex;gap:1rem;flex-wrap:wrap}
 @media (max-width:860px){.hero-ctas{justify-content:center}}
 .hero-cover{display:grid;justify-items:center}
-.hero-cover img{
+.hero-cover img,.hero-cover video{
   width:min(340px,72vw);border-radius:3px;
   box-shadow:0 30px 70px -20px rgba(0,0,0,.8),0 0 60px -10px rgba(201,161,95,.35);
   animation:float 7s ease-in-out infinite;
@@ -300,7 +300,7 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.5rem;background:var(--b
 .revealed{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .hero-cover img{animation:none}
+  .hero-cover img,.hero-cover video{animation:none}
   .will-reveal{opacity:1;transform:none;transition:none}
   .btn,.strip figure:hover img{transition:none;transform:none}
 }
@@ -349,7 +349,7 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.5rem;background:var(--b
       </div>
     </div>
     <figure class="hero-cover">
-      <img src="assets/capa.jpg" alt="Capa do livro O Reino: Uma Nova Utopia Social — brasão dourado ornamentado sobre fundo escuro" width="900" height="1230" fetchpriority="high">
+      <video src="assets/capa-animada.mp4" poster="assets/capa.jpg" autoplay muted loop playsinline width="900" height="1230" aria-label="Capa animada do livro O Reino: Uma Nova Utopia Social"></video>
       <figcaption>Editora Valer · 2024 · 678 páginas · 22 ilustrações</figcaption>
     </figure>
   </div>
@@ -689,8 +689,8 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.5rem;background:var(--b
     
 
     <div class="lojas">
-        <a class="btn btn-loja" href="https://pay.kiwify.com.br/O0ADovO" target="_blank" rel="noopener"><strong>Kiwify</strong> · R$ 19,00</a>
-        <a class="btn btn-loja" href="https://www.amazon.com.br/dp/B0HJ3VW5LN" target="_blank" rel="noopener"><strong>Amazon</strong> · R$ 47,90</a>
+        <a class="btn btn-loja" href="https://pay.kiwify.com.br/O0ADovO" target="_blank" rel="noopener"><img src="assets/logo-kiwify.png" alt="Kiwify"><strong>Kiwify</strong> · R$ 19,00</a>
+        <a class="btn btn-loja" href="https://www.amazon.com.br/dp/B0HJ3VW5LN" target="_blank" rel="noopener"><img src="assets/logo-amazon.svg" alt="Amazon"><strong>Amazon</strong> · R$ 47,90</a>
       </div>
       <p class="nota">O valor pode mudar de loja para loja assim como o pacote que o acompanha. Confira pelo site ou pelo canal de vendas pelo Whatsapp</p>
       <div class="repasse">
