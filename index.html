@@ -304,6 +304,16 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.5rem;background:var(--b
   .will-reveal{opacity:1;transform:none;transition:none}
   .btn,.strip figure:hover img{transition:none;transform:none}
 }
+/* Botões das lojas */
+.lojas{display:flex;flex-direction:column;gap:.8rem;margin:1.6rem auto 0;max-width:26rem}
+.lojas .btn{justify-content:center}
+.lojas .btn img{height:1.5rem;width:auto;max-width:5.5rem;object-fit:contain;background:#fff;border-radius:3px;padding:.15rem .4rem}
+/* Carrosséis automáticos */
+.carrossel{scroll-snap-type:none;scrollbar-width:none}
+.carrossel::-webkit-scrollbar{display:none}
+.carrossel figure{flex:0 0 auto}
+#personagens .strip figcaption{margin-top:.5rem;font-size:.95rem;color:var(--ink-dim);text-align:center;font-style:italic}
+@media (prefers-reduced-motion:reduce){.carrossel{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -674,17 +684,15 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.5rem;background:var(--b
       <li>Citações com fontes e links para livre conferência</li>
       <li>Acesso imediato após o pagamento — Pix ou cartão</li>
     </ul>
-    <a class="btn" href="https://pay.kiwify.com.br/O0ADovO?hideBoleto=true" target="_blank" rel="noopener">Comprar agora · R$ 19</a>
-    <p class="nota">Pagamento seguro pela Kiwify. Assim que o pagamento é aprovado, o livro chega no seu e-mail, sem esperar ninguém responder.</p>
+      <a class="btn" href="https://wa.me/559281503385" target="_blank" rel="noopener">Comprar por R$ 19,00</a>
+    <p class="nota">Compra direta pelo WhatsApp: você fala com o autor e recebe o pacote digital na mesma conversa, sem esperar ninguém responder.</p>
     
 
-    <div class="onde-comprar">
-        <h3>Onde comprar</h3>
-        <p>Pacote digital (PDF + EPUB + audiolivro) – R$ 19,00 pelo WhatsApp: wa.me/559281503385</p>
-        <p>E-book na Amazon – R$ 47,90</p>
-        <p>Também na Kiwify: pay.kiwify.com.br/O0ADovO</p>
-        <p>O valor pode mudar de loja para loja assim como o pacote que o acompanha. Confira pelo site ou pelo canal de vendas pelo Whatsapp</p>
+    <div class="lojas">
+        <a class="btn btn-loja" href="https://pay.kiwify.com.br/O0ADovO" target="_blank" rel="noopener"><strong>Kiwify</strong> · R$ 19,00</a>
+        <a class="btn btn-loja" href="https://www.amazon.com.br/dp/B0HJ3VW5LN" target="_blank" rel="noopener"><strong>Amazon</strong> · R$ 47,90</a>
       </div>
+      <p class="nota">O valor pode mudar de loja para loja assim como o pacote que o acompanha. Confira pelo site ou pelo canal de vendas pelo Whatsapp</p>
       <div class="repasse">
       <h3>Para onde vai o seu dinheiro</h3>
       <p class="linha"><span>Você paga</span><span>R$ 19,00</span></p>
@@ -744,7 +752,16 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2.5rem;background:var(--b
 })();
 </script>
 <script>
-(function(){var d=document.getElementById('ct-box');if(!d||!d.showModal)return;var im=d.querySelector('img');
+(function(){
+var caps=document.querySelectorAll('#personagens .strip figure');
+caps.forEach(function(f){var img=f.querySelector('img');if(!img||f.querySelector('figcaption'))return;var cap=document.createElement('figcaption');cap.textContent=img.alt.replace('Cartaz: ','');f.appendChild(cap);});
+function carrossel(seletor,velocidade){var el=document.querySelector(seletor);if(!el)return;el.classList.add('carrossel');el.innerHTML+=el.innerHTML;var metade=el.scrollWidth/2,pausado=false,ultimo=null;el.addEventListener('mouseenter',function(){pausado=true});el.addEventListener('mouseleave',function(){pausado=false});el.addEventListener('touchstart',function(){pausado=true},{passive:true});el.addEventListener('touchend',function(){pausado=false},{passive:true});el.addEventListener('focusin',function(){pausado=true});el.addEventListener('focusout',function(){pausado=false});function passo(t){if(ultimo===null)ultimo=t;var dt=Math.min(50,t-ultimo);ultimo=t;if(!pausado){el.scrollLeft+=velocidade*dt/1000;if(el.scrollLeft>=metade)el.scrollLeft-=metade;}requestAnimationFrame(passo);}requestAnimationFrame(passo);}
+carrossel('#personagens .strip',50);
+carrossel('#cartazes .strip',50);
+})();
+</script>
+<script>
+(function(){var d=document.getElementById('ct-box');;if(!d||!d.showModal)return;var im=d.querySelector('img');
 document.querySelectorAll('.cartazes .ct img').forEach(function(i){i.parentNode.addEventListener('click',function(){im.src=i.src;im.alt=i.alt;d.showModal();});});
 d.addEventListener('click',function(e){if(e.target===d||e.target.classList.contains('ct-x'))d.close();});})();
 </script>
